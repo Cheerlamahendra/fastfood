@@ -1,0 +1,48 @@
+# Fast Food Web Application - Backend
+
+A backend application developed using Java and Spring Boot for managing a Fast Food Web Application. This project provides REST APIs for user authentication and food product management with admin functionalities.
+
+## 🚀 Features
+
+### User Features
+- User Signup
+- User Login using Email and Password
+- View Available Food Products
+
+### Admin Features
+- Add New Products
+- Update Product Details
+- Delete Products
+- Manage Product Visibility
+- Hide Unavailable Food Items from Users
+
+### Additional Features
+- REST API Architecture
+- Image Upload using Cloudinary
+- MySQL Database Integration
+- Layered Architecture Implementation
+
+---
+
+## 🛠️ Tech Stack
+
+- Java
+- Spring Boot
+- REST APIs
+- JPA / Hibernate
+- MySQL
+- Cloudinary
+- Git
+
+---
+
+## 📂 Project Structure
+
+```text
+controllers/
+service/
+repositories/
+entityClasses/
+DTOClasses/
+responseClasses/
+configuration/
